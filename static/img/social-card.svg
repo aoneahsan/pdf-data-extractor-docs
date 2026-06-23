@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="pdf-data-extractor — extract everything from any PDF as JSON / JSONL / CSV">
+  <defs>
+    <linearGradient id="pdx-card-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a0a06"/>
+      <stop offset="1" stop-color="#2a120a"/>
+    </linearGradient>
+    <linearGradient id="pdx-card-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#dc2626"/>
+      <stop offset="1" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#pdx-card-bg)"/>
+  <!-- decorative logo -->
+  <g transform="translate(80, 150)">
+    <rect width="140" height="140" rx="32" fill="url(#pdx-card-accent)"/>
+    <path d="M44 36 h34 l20 20 v44 a4 4 0 0 1 -4 4 H48 a4 4 0 0 1 -4 -4 Z" fill="#ffffff"/>
+    <path d="M78 36 v20 h20" fill="none" stroke="#ea580c" stroke-width="4" stroke-linejoin="round"/>
+    <rect x="56" y="70" width="34" height="6" rx="3" fill="#dc2626"/>
+    <rect x="56" y="84" width="26" height="6" rx="3" fill="#f59e0b"/>
+  </g>
+  <!-- title block -->
+  <g transform="translate(260, 170)">
+    <text x="0" y="58" font-family="Inter, system-ui, sans-serif" font-size="76" font-weight="800" fill="#ffffff">pdf-data-extractor</text>
+    <text x="0" y="126" font-family="Inter, system-ui, sans-serif" font-size="32" font-weight="400" fill="#fca5a5">Extract text, tables, forms &amp; regex matches</text>
+    <text x="0" y="170" font-family="Inter, system-ui, sans-serif" font-size="32" font-weight="400" fill="#fca5a5">from any PDF as JSON / JSONL / CSV</text>
+  </g>
+  <!-- bottom strip -->
+  <rect x="0" y="610" width="1200" height="20" fill="url(#pdx-card-accent)"/>
+  <text x="80" y="540" font-family="Inter, system-ui, sans-serif" font-size="22" fill="#fca5a5">pdf-data-extractor-docs.aoneahsan.com</text>
+  <text x="80" y="572" font-family="Inter, system-ui, sans-serif" font-size="22" fill="#fca5a5">Python CLI + library · MIT · Built by Ahsan Mahmood · aoneahsan.com</text>
+</svg>

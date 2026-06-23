@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="pdf-data-extractor logo">
+  <title>pdf-data-extractor</title>
+  <desc>A document with structured data braces, representing extracting structured JSON/CSV data from a PDF</desc>
+  <defs>
+    <linearGradient id="pdx-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#dc2626"/>
+      <stop offset="1" stop-color="#ea580c"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="url(#pdx-grad)"/>
+  <!-- document page -->
+  <path d="M20 16 h14 l8 8 v18 a2 2 0 0 1 -2 2 H22 a2 2 0 0 1 -2 -2 Z" fill="#ffffff" opacity="0.95"/>
+  <path d="M34 16 v8 h8" fill="none" stroke="#ea580c" stroke-width="2" stroke-linejoin="round"/>
+  <!-- extracted data lines -->
+  <rect x="24" y="30" width="14" height="2.4" rx="1.2" fill="#dc2626"/>
+  <rect x="24" y="35" width="11" height="2.4" rx="1.2" fill="#f59e0b"/>
+  <!-- structured-data braces below, the "extraction" -->
+  <path d="M22 50 q-3 0 -3 -3 q0 -3 -3 -3 q3 0 3 -3 q0 -3 3 -3" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M42 50 q3 0 3 -3 q0 -3 3 -3 q-3 0 -3 -3 q0 -3 -3 -3" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

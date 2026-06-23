@@ -1,0 +1,79 @@
+/**
+ * pdf-data-extractor — brand palette
+ * Primary: crimson red (PDF). Accent: amber (decorative; hover/focus rings).
+ */
+
+:root {
+  --ifm-color-primary: #dc2626;
+  --ifm-color-primary-dark: #c41f1f;
+  --ifm-color-primary-darker: #b91c1c;
+  --ifm-color-primary-darkest: #991b1b;
+  --ifm-color-primary-light: #e23b3b;
+  --ifm-color-primary-lighter: #e84d4d;
+  --ifm-color-primary-lightest: #ef6f6f;
+
+  --ifm-color-secondary: #f59e0b;
+  --ifm-color-success: #10b981;
+  --ifm-color-info: #ea580c;
+  --ifm-color-warning: #f59e0b;
+  --ifm-color-danger: #ef4444;
+
+  --ifm-code-font-size: 92%;
+  --ifm-font-family-base: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+  --ifm-heading-font-weight: 700;
+
+  --docusaurus-highlighted-code-line-bg: rgba(220, 38, 38, 0.10);
+
+  /* Soft accent surfaces used by callouts + hero */
+  --pdx-surface-accent: rgba(245, 158, 11, 0.07);
+  --pdx-surface-brand: rgba(220, 38, 38, 0.06);
+}
+
+/* Dark mode — keep brand recognisable, raise contrast */
+[data-theme='dark'] {
+  --ifm-color-primary: #f87171;
+  --ifm-color-primary-dark: #f55a5a;
+  --ifm-color-primary-darker: #f34d4d;
+  --ifm-color-primary-darkest: #ef2c2c;
+  --ifm-color-primary-light: #fa8888;
+  --ifm-color-primary-lighter: #fb9595;
+  --ifm-color-primary-lightest: #fdbcbc;
+
+  --ifm-background-color: #18120f;
+  --ifm-background-surface-color: #241b16;
+
+  --docusaurus-highlighted-code-line-bg: rgba(248, 113, 113, 0.18);
+}
+
+/* Subtle entrance animation, respects reduced motion */
+@media (prefers-reduced-motion: no-preference) {
+  .markdown > h1,
+  .markdown > h2 {
+    animation: pdx-fade-up 420ms ease-out both;
+  }
+  @keyframes pdx-fade-up {
+    from { opacity: 0; transform: translateY(6px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+}
+
+.theme-code-block {
+  border-radius: 10px;
+}
+
+/* Author callout used on the about-the-author page */
+.pdx-author-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 1.25rem 1.5rem;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-left: 4px solid var(--ifm-color-primary);
+  border-radius: 12px;
+  background: var(--pdx-surface-brand);
+  margin: 1.5rem 0;
+}
+
+.pdx-author-card a {
+  font-weight: 600;
+}

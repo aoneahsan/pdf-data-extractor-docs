@@ -1,0 +1,47 @@
+# pdf-data-extractor — Documentation Index
+
+> `pdf-data-extractor` is a Python command-line tool and importable library that extracts text, tables, images, links, annotations, form fields, the outline (table of contents), metadata, embedded file attachments, digital-signature information, and structured regex matches (emails, phone numbers, CNICs, IBANs, credit cards, custom patterns, and more) from any PDF, and writes the result as JSON, JSONL, or CSV. It is resumable, processes pages in batches, and can fall back to OCR on image-only (scanned) pages. MIT-licensed. Author: Ahsan Mahmood (https://aoneahsan.com).
+
+## About
+
+`pdf-data-extractor` is a single self-contained Python package (`requires-python >= 3.10`, tested on 3.10–3.13). After installing it, four equivalent commands are on your PATH — `pdf-data-extractor`, `pdf-dataextractor`, `pdf-dx`, `pdfdx` — and the package can also be run as `python -m pdf_data_extractor`. The same functionality is available as a library: `from pdf_data_extractor import extract_pdf, extract_patterns, BUILTIN_PATTERNS`.
+
+It ships three extraction engines (`fast` = PyMuPDF, `full` = PyMuPDF + pdfplumber, `docling` = IBM Docling), a library of 23 built-in named regex patterns plus user-defined custom patterns, three output formats with optional multi-file splitting, and a resumable batched cache so a long extraction can be re-run and pick up where it left off.
+
+This `llms.txt` follows the [llmstxt.org](https://llmstxt.org) spec — a structured index for large language models.
+
+## Getting Started
+
+- [Introduction](https://pdf-data-extractor-docs.aoneahsan.com/intro): what the tool extracts, who it is for, and how the pieces fit together.
+- [Installation](https://pdf-data-extractor-docs.aoneahsan.com/getting-started/installation): pip/pipx/uvx install, optional extras (`[ocr]`, `[docling]`, `[all]`), and system dependencies for OCR.
+- [Quick Start](https://pdf-data-extractor-docs.aoneahsan.com/getting-started/quick-start): your first extraction in under a minute.
+
+## Guides
+
+- [Pattern extraction](https://pdf-data-extractor-docs.aoneahsan.com/guides/pattern-extraction): the 23 built-in patterns, aliases, custom `--pattern NAME=REGEX`, config files, validators (Luhn/IBAN/CNIC), and `--patterns-only` mode.
+- [Output formats](https://pdf-data-extractor-docs.aoneahsan.com/guides/output-formats): JSON vs JSONL (`pages`/`matches`) vs CSV, and when to use each.
+- [Splitting large outputs](https://pdf-data-extractor-docs.aoneahsan.com/guides/splitting-large-outputs): `--split-mb`, `--split-lines`, `--split-pages`, part files, and the `.index.json`.
+- [Resumable batched extraction](https://pdf-data-extractor-docs.aoneahsan.com/guides/resumable-batching): how the cache works, when it resumes vs starts fresh, and the cache directory layout.
+- [OCR for scanned PDFs](https://pdf-data-extractor-docs.aoneahsan.com/guides/ocr): auto / forced / off OCR, languages, DPI, threshold, and system prerequisites.
+- [Engines](https://pdf-data-extractor-docs.aoneahsan.com/guides/engines): fast vs full vs docling, and the table/layout engine choices.
+
+## Reference
+
+- [CLI reference](https://pdf-data-extractor-docs.aoneahsan.com/reference/cli): every flag, grouped, with defaults and exit codes.
+- [Pattern library](https://pdf-data-extractor-docs.aoneahsan.com/reference/patterns): every built-in pattern name, what it matches, and its validator.
+- [Library API](https://pdf-data-extractor-docs.aoneahsan.com/reference/library-api): `extract_pdf`, `extract_patterns`, `compile_patterns`, `Pattern`, `PatternMatch`, `BUILTIN_PATTERNS`.
+- [Output schema](https://pdf-data-extractor-docs.aoneahsan.com/reference/output-schema): the full shape of the JSON document (`file`, `document`, `pages`, `patterns`).
+- [Exit codes](https://pdf-data-extractor-docs.aoneahsan.com/reference/exit-codes): 0/1/2/3/4/5/130 and what each means.
+
+## More
+
+- [Examples](https://pdf-data-extractor-docs.aoneahsan.com/examples): copy-paste recipes for common jobs.
+- [FAQ](https://pdf-data-extractor-docs.aoneahsan.com/faq): answers to common questions and honest limitations.
+- [Changelog](https://pdf-data-extractor-docs.aoneahsan.com/changelog): per-version release notes.
+- [About the Author](https://pdf-data-extractor-docs.aoneahsan.com/about-the-author): Ahsan Mahmood's developer profile, links, contact.
+
+## Project links
+
+- Source repository: https://github.com/aoneahsan/pdf-data-extractor
+- PyPI package: `pdf-data-extractor` (publish pending at the time of writing)
+- License: MIT

@@ -1,0 +1,69 @@
+{
+  "$schema": "https://pdf-data-extractor-docs.aoneahsan.com/sitemap-index.json",
+  "name": "pdf-data-extractor Documentation Sitemap Index",
+  "description": "Machine-readable site index complementing sitemap.xml. Lists the main content hubs and their canonical URLs for search engines, AI crawlers, and answer-engine bots.",
+  "site": {
+    "name": "pdf-data-extractor Documentation",
+    "url": "https://pdf-data-extractor-docs.aoneahsan.com",
+    "sourceRepository": "https://github.com/aoneahsan/pdf-data-extractor-docs",
+    "package": "https://github.com/aoneahsan/pdf-data-extractor",
+    "license": "MIT",
+    "author": {
+      "name": "Ahsan Mahmood",
+      "url": "https://aoneahsan.com",
+      "email": "aoneahsan@gmail.com"
+    },
+    "lastUpdated": "2026-06-23"
+  },
+  "discovery": {
+    "sitemap": "https://pdf-data-extractor-docs.aoneahsan.com/sitemap.xml",
+    "robots": "https://pdf-data-extractor-docs.aoneahsan.com/robots.txt",
+    "llms": "https://pdf-data-extractor-docs.aoneahsan.com/llms.txt",
+    "humans": "https://pdf-data-extractor-docs.aoneahsan.com/humans.txt",
+    "security": "https://pdf-data-extractor-docs.aoneahsan.com/.well-known/security.txt"
+  },
+  "sections": [
+    {
+      "id": "getting-started",
+      "title": "Getting Started",
+      "url": "https://pdf-data-extractor-docs.aoneahsan.com/getting-started/installation",
+      "pageCount": 2,
+      "type": "How-to"
+    },
+    {
+      "id": "guides",
+      "title": "Guides",
+      "url": "https://pdf-data-extractor-docs.aoneahsan.com/guides/pattern-extraction",
+      "pageCount": 6,
+      "type": "How-to"
+    },
+    {
+      "id": "reference",
+      "title": "Reference",
+      "url": "https://pdf-data-extractor-docs.aoneahsan.com/reference/cli",
+      "pageCount": 5,
+      "type": "Reference"
+    },
+    {
+      "id": "examples",
+      "title": "Examples",
+      "url": "https://pdf-data-extractor-docs.aoneahsan.com/examples",
+      "pageCount": 1,
+      "type": "Tutorial"
+    },
+    {
+      "id": "faq",
+      "title": "FAQ",
+      "url": "https://pdf-data-extractor-docs.aoneahsan.com/faq",
+      "pageCount": 1,
+      "type": "Explanation"
+    }
+  ],
+  "totalPages": 18,
+  "diataxisCoverage": {
+    "tutorial": true,
+    "howTo": true,
+    "reference": true,
+    "explanation": true
+  }
+}

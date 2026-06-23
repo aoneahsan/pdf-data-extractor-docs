@@ -1,0 +1,24 @@
+/* TEAM */
+
+Maintainer + Author: Ahsan Mahmood
+Site: https://aoneahsan.com
+Email: aoneahsan@gmail.com
+LinkedIn: https://linkedin.com/in/aoneahsan
+GitHub: https://github.com/aoneahsan
+npm: https://www.npmjs.com/~aoneahsan
+Location: Pakistan
+
+/* THANKS */
+
+To the maintainers of PyMuPDF, pypdf, pdfplumber, Pillow, tqdm, pytesseract,
+pdf2image, and IBM Docling — the libraries pdf-data-extractor stands on. To
+everyone who filed an issue or suggested a pattern.
+
+/* SITE */
+
+Last update: 2026-06-23
+Standards: HTML5, CSS3, Markdown, JSON-LD
+Components: Docusaurus 3, React 19, TypeScript, Mermaid
+Software: Visual Studio Code, Anthropic Claude (development assistant)
+Hosting: Firebase Hosting + GitHub Pages
+Source: https://github.com/aoneahsan/pdf-data-extractor-docs

@@ -1,0 +1,49 @@
+{
+  "$schema": "pdf-data-extractor-docs-content-tracker",
+  "description": "Resumable content-batch tracker for the pdf-data-extractor documentation site. Every documented fact is sourced from ../pdf-data-extractor/src/pdf_data_extractor/.",
+  "site": "pdf-data-extractor-docs",
+  "repo": "https://github.com/aoneahsan/pdf-data-extractor-docs",
+  "sourcePackage": "https://github.com/aoneahsan/pdf-data-extractor",
+  "createdAt": "2026-06-23",
+  "lastUpdated": "2026-06-23",
+  "framework": "Docusaurus 3 (classic preset + Mermaid), cloned from native-update-docs template",
+  "totalPages": 18,
+  "status": "baseline-complete",
+  "batches": [
+    {
+      "id": "batch-01",
+      "date": "2026-06-23",
+      "status": "complete",
+      "title": "Complete baseline documentation",
+      "pages": [
+        "intro.md",
+        "getting-started/installation.md",
+        "getting-started/quick-start.md",
+        "guides/pattern-extraction.md",
+        "guides/output-formats.md",
+        "guides/splitting-large-outputs.md",
+        "guides/resumable-batching.md",
+        "guides/ocr.md",
+        "guides/engines.md",
+        "reference/cli.md",
+        "reference/patterns.md",
+        "reference/library-api.md",
+        "reference/output-schema.md",
+        "reference/exit-codes.md",
+        "examples.md",
+        "faq.md",
+        "changelog.md",
+        "about-the-author.md"
+      ],
+      "notes": "Source-accurate against pdf-data-extractor v2.1.0 (cli.py / extractor.py / output.py / patterns.py). Diataxis coverage: tutorial (quick-start, examples), how-to (guides), reference (cli/patterns/library-api/output-schema/exit-codes), explanation (intro, faq). SEO/JSON-LD + robots/llms.txt in place."
+    }
+  ],
+  "nextBatchSuggestion": {
+    "rationale": "Baseline is complete and source-accurate. Re-verify only when the package's CLI surface, pattern list, output schema, or version changes; then update the affected reference/guide pages + changelog and bump lastUpdated.",
+    "trigger": "A change in ../pdf-data-extractor/src/pdf_data_extractor/ (flags, patterns, output fields) or a new release."
+  },
+  "verification": {
+    "typecheck": "yarn typecheck (tsc --noEmit) — must exit 0",
+    "build": "yarn build (docusaurus build → ./build) — must exit 0"
+  }
+}
