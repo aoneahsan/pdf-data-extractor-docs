@@ -33,6 +33,11 @@ Finish the real task fast + correctly FIRST; docs/trackers/sync are a footnote (
 | No secrets | This is a public repo — nothing private ever committed. |
 | One commit per task | One descriptive commit per docs change/batch; push to `o main`. |
 
+## Gitignore Hygiene (IRON-SOLID)
+`.gitignore` stays current with the project structure — ignore only recoverable artifacts (build/`dist`/`www`/`node_modules`/logs/caches/IDE), never lose source. Custom rules always present: `*.ignore.*`, `project-record-ignore/`. This is a **PUBLIC** repo -> secrets/`.env`/keystores are NEVER tracked.
+Full rule + private/public protocol: `~/.claude/rules/project-config.md`.
+Gitignore Last Verified: 2026-06-24
+
 ## Hosting
 
 - **GitHub Pages**: `.github/workflows/deploy-pages.yml` publishes on push to `main` (enable Pages → Source = GitHub Actions once). Custom domain via `static/CNAME`.
